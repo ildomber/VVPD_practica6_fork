@@ -6,10 +6,13 @@ def sum_elements(m):
     row_sums = m.sum(axis=1)
     col_sums = m.sum(axis=0)
     lines = ['Суммы строк:']
+
     for i, s in enumerate(row_sums):
         lines.append(f'строка {i}: {int(s)}')
+
     for j, s in enumerate(col_sums):
-        lines.append(f'строка {j}: {int(s)}')
+        lines.append(f'столбец {j}: {int(s)}')
+
     return "\n".join(lines)
 
 
@@ -28,7 +31,7 @@ def main_diagonal(m):
 
 
 def replace_first_sum(m):
-    """Меняет элементы,меньшие суммы первой строки,на эту сумму"""
+    """Меняет элементы, меньшие суммы первой строки,на эту сумму"""
     first_row_sum = int(m[0].sum())
     res = m.copy()
     mask = res < first_row_sum
@@ -39,7 +42,7 @@ def replace_first_sum(m):
 
 
 def sum_not_zero_elements(m):
-    """считает суммы строк не равных нулю"""
+    """Считает суммы строк не равных нулю"""
     total = 0
     rows = []
     for i, row in enumerate(m):

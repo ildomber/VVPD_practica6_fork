@@ -29,16 +29,16 @@ def main():
                 print("Сначала введите размер (п.1).")
                 continue
 
-            print("a) вручную  b) автоматически  c) назад")
+            print("1) вручную  2) автоматически  3) назад")
             sub = input("Выбор: ").strip().lower()
 
-            if sub == "a":
+            if sub == "1":
                 matrix = create_manual(rows, cols)
 
-            elif sub == "b":
+            elif sub == "2":
                 matrix = create_random(rows, cols)
 
-            elif sub == "c":
+            elif sub == "3":
                 continue
 
             else:
