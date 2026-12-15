@@ -28,9 +28,26 @@ def create_manual(rows, cols):
     return m
 
 
-def create_random(rows, cols):
-    """Создает двухмерный массив со случайными числами"""
-    return np.random.randint(0, 101, size=(rows, cols))
+def create_random(rows, cols, low=0, high=100):
+    """Создает двухмерный массив со случайными числами в заданном диапазоне"""
+    while True:
+
+        low = input("Нижний порог: ")
+        high = input("Верхний порог: ")
+
+        try:
+            low = int(low)
+            high = int(high)
+
+        except ValueError:
+            print("Введите целое число.")
+
+        if low > high:
+            print("Нижний порог должен быть меньше верхнего")
+            break
+
+        return np.random.randint(low, high + 1, size=(rows, cols))
+
 
 
 def show(m):
