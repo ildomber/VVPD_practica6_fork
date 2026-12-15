@@ -1,9 +1,8 @@
 """Меню, ввод и вывод."""
 import numpy as np
 
-
 def input_size():
-    '''Ввод ширины и высоты'''
+    """Ввод ширины и высоты"""
     while True:
         try:
             w = int(input("Ширина (столбцы): "))
@@ -16,7 +15,7 @@ def input_size():
 
 
 def create_manual(rows, cols):
-    '''Создает двухмерный массив с ручным вводом элементов'''
+    """Создает двухмерный массив с ручным вводом элементов"""
     m = np.zeros((rows, cols), dtype=int)
     for i in range(rows):
         for j in range(cols):
@@ -30,11 +29,11 @@ def create_manual(rows, cols):
 
 
 def create_random(rows, cols):
-    '''Создает двухмерный массив со случайными числами'''
+    """Создает двухмерный массив со случайными числами"""
     return np.random.randint(0, 101, size=(rows, cols))
 
 
 def show(m):
-    '''Выводит массив на экран'''
+    """Выводит массив на экран"""
     print("\nМассив:")
     print(m)

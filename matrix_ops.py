@@ -1,7 +1,6 @@
 """Операции над двухмерным массивом"""
 import numpy as np
 
-
 def sum_elements(m):
     """Сумма элементов каждого столбца и строки"""
     row_sums = m.sum(axis=1)
